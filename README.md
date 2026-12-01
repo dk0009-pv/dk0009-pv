@@ -281,10 +281,6 @@ B.Tech in Artificial Intelligence & Data Science
   </a>
 </p>
 
-<p align="center">
-  📧 vdkpulagalla@gmail.com
-</p>
-
 ---
 
 <h3 align="center">
